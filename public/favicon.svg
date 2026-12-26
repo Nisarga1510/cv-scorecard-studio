@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="resumeiq-gradient" x1="5" y1="4" x2="43" y2="45" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5843D8" />
+      <stop offset="1" stop-color="#9E49CF" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="44" height="44" rx="14" fill="url(#resumeiq-gradient)" />
+  <path d="M15 35V13h9.1c5.1 0 8.2 2.7 8.2 7.1 0 3.1-1.6 5.3-4.3 6.3L34 35h-6.3l-5.1-7.7H20V35h-5Zm5-12h3.8c2.3 0 3.5-.9 3.5-2.8s-1.2-2.8-3.5-2.8H20V23Z" fill="#fff" />
+</svg>
